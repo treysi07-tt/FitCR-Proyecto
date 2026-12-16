@@ -1,7 +1,129 @@
-﻿@page "/"
+@page "/"
 
-<PageTitle>Home</PageTitle>
+<PageTitle>FitCR | Inicio</PageTitle>
 
-<h1>Hello, world!</h1>
+<section class="portada">
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-9">
+                <h1>
+                    Entrena a tu ritmo.
+                    <span class="texto-cian">Alcanza tus objetivos.</span>
+                </h1>
 
-Welcome to your new app.
+                <p class="lead">
+                    Consulta tus rutinas, registra tu progreso y entrena
+                    con el apoyo de nuestros entrenadores.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#planes" class="btn boton-acento btn-lg">
+                        Conocer planes
+                    </a>
+                    <a href="/registro" class="btn btn-outline-light btn-lg">
+                        Registrarme
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="planes" class="container seccion">
+    <h2 class="mb-2">Nuestros planes mensuales</h2>
+    <p class="text-secondary mb-4">
+        Elige los servicios que necesitas para entrenar.
+    </p>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <article class="tarjeta-plan">
+                <i class="bi bi-lightning-charge icono-fitcr" aria-hidden="true"></i>
+                <h3>Plan Básico</h3>
+                <p class="precio">₡15.000 <small>/ mes</small></p>
+                <ul>
+                    <li>Acceso al gimnasio.</li>
+                    <li>Rutinas de entrenamiento.</li>
+                    <li>Seguimiento del progreso.</li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="col-md-4">
+            <article class="tarjeta-plan">
+                <i class="bi bi-heart-pulse icono-fitcr" aria-hidden="true"></i>
+                <h3>Plan Plus</h3>
+                <p class="precio">₡25.000 <small>/ mes</small></p>
+                <ul>
+                    <li>Beneficios del plan básico.</li>
+                    <li>Clases grupales.</li>
+                    <li>Acceso al spa.</li>
+                </ul>
+            </article>
+        </div>
+
+        <div class="col-md-4">
+            <article class="tarjeta-plan">
+                <i class="bi bi-star icono-fitcr" aria-hidden="true"></i>
+                <h3>Plan Premium</h3>
+                <p class="precio">₡35.000 <small>/ mes</small></p>
+                <ul>
+                    <li>Beneficios del plan plus.</li>
+                    <li>Acceso a sauna.</li>
+                    <li>Zona de recuperación.</li>
+                </ul>
+            </article>
+        </div>
+    </div>
+
+    <div class="entrenador-adicional mt-4">
+        <div>
+            <h3 class="h5 mb-1">Entrenador personal</h3>
+            <p class="mb-0">
+                Disponible en cualquiera de los tres planes por ₡20.000 adicionales al mes.
+            </p>
+        </div>
+        <a href="/registro" class="btn boton-principal">Crear cuenta</a>
+    </div>
+</section>
+
+<section id="accesos" class="container seccion accesos">
+    <h2 class="mb-2">Acceso a FitCR</h2>
+    <p class="text-secondary mb-4">Selecciona tu tipo de usuario.</p>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <article class="tarjeta-acceso">
+                <i class="bi bi-person-circle icono-fitcr" aria-hidden="true"></i>
+                <h3>Cliente</h3>
+                <p>Consulta tus rutinas, objetivos y progreso.</p>
+                <a href="/acceso/cliente" class="btn boton-principal w-100">
+                    Iniciar sesión
+                </a>
+                <a href="/registro" class="registro-enlace">Crear cuenta</a>
+            </article>
+        </div>
+
+        <div class="col-md-4">
+            <article class="tarjeta-acceso">
+                <i class="bi bi-person-badge icono-fitcr" aria-hidden="true"></i>
+                <h3>Entrenador</h3>
+                <p>Gestiona clientes, rutinas y clases.</p>
+                <a href="/acceso/entrenador" class="btn boton-principal w-100">
+                    Iniciar sesión
+                </a>
+            </article>
+        </div>
+
+        <div class="col-md-4">
+            <article class="tarjeta-acceso">
+                <i class="bi bi-shield-lock icono-fitcr" aria-hidden="true"></i>
+                <h3>Administrador</h3>
+                <p>Gestiona usuarios, planes y pagos.</p>
+                <a href="/acceso/administrador" class="btn boton-principal w-100">
+                    Iniciar sesión
+                </a>
+            </article>
+        </div>
+    </div>
+</section>

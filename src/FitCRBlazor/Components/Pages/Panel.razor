@@ -1,0 +1,28 @@
+@page "/panel"
+@attribute [Authorize(Roles = "Cliente,Entrenador de Gimnasio,Entrenador Personal,Administrador")]
+
+<PageTitle>FitCR | Mi cuenta</PageTitle>
+
+<section class="cabecera-pagina bg-dark text-white">
+    <div class="container py-3">
+        <h1 class="h2 mb-0">Mi cuenta</h1>
+    </div>
+</section>
+
+<div class="container py-5">
+    <AuthorizeView>
+        <Authorized Context="sesion">
+            <div class="panel-formulario bg-white border rounded-3 p-4">
+                <h2 class="h4">Bienvenido, @(sesion.User.Identity?.Name)</h2>
+                <p>Tipo de usuario: @(sesion.User.FindFirst(ClaimTypes.Role)?.Value)</p>
+
+                <form method="post" action="/sesion/cerrar">
+                    <AntiforgeryToken />
+                    <button type="submit" class="btn btn-primary btn-formulario">
+                        Cerrar sesión
+                    </button>
+                </form>
+            </div>
+        </Authorized>
+    </AuthorizeView>
+</div>

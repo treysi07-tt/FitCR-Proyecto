@@ -58,3 +58,58 @@ h1:focus {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
 }
+
+/* Estilos generales de formularios FitCR */
+
+.cabecera-pagina {
+    background: linear-gradient(135deg, #0b1f3a, #13305a);
+    color: white;
+    padding: 30px 0;
+}
+
+.cabecera-pagina h1 {
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.panel-formulario {
+    background-color: white;
+    border: 1px solid #dde4ee;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 6px 24px rgba(11, 31, 58, 0.08);
+}
+
+.form-label {
+    font-weight: 500;
+    color: #1b2430;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0a66c2;
+    box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.15);
+}
+
+.btn-formulario {
+    background-color: #0a66c2;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    border: none;
+}
+
+.btn-formulario:hover {
+    background-color: #08529c;
+    color: white;
+}
+
+.campo-obligatorio {
+    color: #b42318;
+}

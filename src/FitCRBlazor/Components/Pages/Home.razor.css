@@ -1,0 +1,158 @@
+/* Encabezado de la página de inicio */
+.portada {
+    background: radial-gradient(circle at 85% 20%, rgba(0, 180, 216, 0.35), transparent 45%),
+                linear-gradient(135deg, var(--fitcr-noche), var(--fitcr-azul));
+    color: white;
+    padding: 30px 0;
+}
+
+.portada h1 {
+    font-family: 'Sora', 'Segoe UI', Arial, sans-serif;
+    font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+    font-weight: 700;
+    max-width: 780px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.portada p {
+    max-width: 650px;
+    color: #e1ebf7;
+}
+
+.texto-cian {
+    color: var(--fitcr-cian);
+}
+
+.boton-acento {
+    background-color: var(--fitcr-ambar);
+    color: var(--fitcr-noche);
+    font-weight: 600;
+}
+
+.boton-acento:hover {
+    background-color: #ffc933;
+    color: var(--fitcr-noche);
+}
+
+.boton-principal {
+    background-color: var(--fitcr-accion);
+    color: white;
+    font-weight: 600;
+    border: 1px solid var(--fitcr-accion);
+}
+
+.boton-principal:hover {
+    background-color: #08529c;
+    border-color: #08529c;
+    color: white;
+}
+
+/* Tarjetas de planes y tipos de usuario */
+.seccion {
+    padding-top: 48px;
+    padding-bottom: 36px;
+}
+
+.seccion h2,
+.seccion h3 {
+    font-family: 'Sora', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+}
+
+.tarjeta-plan,
+.tarjeta-acceso {
+    background-color: white;
+    border: 1px solid var(--fitcr-borde);
+    border-radius: 16px;
+    padding: 25px;
+    height: 100%;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta-plan:hover,
+.tarjeta-acceso:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 24px rgba(11, 31, 58, 0.08);
+}
+
+.icono-fitcr {
+    display: inline-block;
+    color: var(--fitcr-accion);
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.tarjeta-plan h3,
+.tarjeta-acceso h3 {
+    font-size: 1.35rem;
+    color: var(--fitcr-noche);
+}
+
+.precio {
+    color: var(--fitcr-accion);
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin: 12px 0 20px;
+}
+
+.precio small {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #5a6575;
+}
+
+.tarjeta-plan ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.tarjeta-plan li {
+    margin-bottom: 10px;
+}
+
+.entrenador-adicional {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    background-color: #e7f3fb;
+    border: 1px solid #cde0ef;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.accesos {
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+.tarjeta-acceso {
+    text-align: center;
+}
+
+.tarjeta-acceso p {
+    min-height: 48px;
+    color: #5a6575;
+}
+
+.registro-enlace {
+    color: var(--fitcr-accion);
+    display: block;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .portada {
+        padding: 10px 0;
+    }
+
+    .seccion {
+        padding-top: 30px;
+    }
+
+    .tarjeta-acceso p {
+        min-height: auto;
+    }
+}
