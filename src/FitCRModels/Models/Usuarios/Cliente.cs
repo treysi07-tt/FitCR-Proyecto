@@ -15,7 +15,7 @@ namespace FitCR.Models.Usuarios
             if (Estatura <= 0 || Peso <= 0)
             {
                 throw new InvalidOperationException(
-                    "El peso y la estaturan no puede ser cero. Ingrese datos correctos."
+                    "El peso y la estaturan no pueden ser cero, deben ser mayor."
                 );
             }
 

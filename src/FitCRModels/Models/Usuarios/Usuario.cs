@@ -1,5 +1,4 @@
-﻿
-namespace FitCR.Models.Usuarios
+﻿namespace FitCR.Models.Usuarios
 {
     public abstract class Usuario
     {
@@ -8,6 +7,8 @@ namespace FitCR.Models.Usuarios
         public string NombreUsuario { get; set; } = "";
         public int Edad { get; set; }
         public string ContrasenaHash { get; set; } = "";
+        public bool Activo { get; set; } = true;
+        public bool DebeCambiarContrasena { get; set; } = false;
         public abstract string ObtenerTipoUsuario();
     }
 }
