@@ -23,5 +23,10 @@
 	  </PackageReference>
 	</ItemGroup>
 
+	<ItemGroup>
+	  <ProjectReference Include="..\FitCRModels\FitCRModels.csproj" />
+	  <ProjectReference Include="..\FitCRController\FitCRController.csproj" />
+	</ItemGroup>
+
 </Project>
 

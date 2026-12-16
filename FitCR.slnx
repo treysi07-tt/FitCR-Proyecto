@@ -1,3 +1,13 @@
 <Solution>
-  <Project Path="FitCR.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/FitCRBlazor/FitCRBlazor.csproj" />
+    <Project Path="src/FitCRController/FitCRController.csproj" />
+    <Project Path="src/FitCRModels/FitCRModels.csproj" />
+  </Folder>
+  <Folder Name="/src/FitCRDesktop/">
+    <Project Path="src/FitCRDesktop/FitCR.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/FitCRControllerTest/FitCRControllerTest.csproj" />
+  </Folder>
 </Solution>
